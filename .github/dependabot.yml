@@ -8,4 +8,15 @@ updates:
   - package-ecosystem: "npm" # See documentation for possible values
     directory: "/" # Location of package manifests
     schedule:
-      interval: "daily"
+      interval: "weekly"
+    groups:
+      # One pull request a week for every minor and patch update. Major
+      # version jumps stay out of the group and come as their own pull
+      # requests, so one that can't be installed yet doesn't hold up the rest.
+      # Security updates aren't affected by this group and still come at once.
+      minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
