@@ -2,7 +2,7 @@
 
 # Clepsydra
 
-https://aquiferpumpingtest.org/
+https://bell-kevin.github.io/clepsydra/
 
 Clepsydra - the water clock
 
@@ -272,6 +272,6 @@ code in Copilot.
 
 ![Logo of the GiveUpGitHub campaign](https://sfconservancy.org/img/GiveUpGitHub.png)
 
-https://aquiferpumpingtest.org/
+https://bell-kevin.github.io/clepsydra/
 
 <p align="right"><a href="#readme-top">back to top</a></p>
